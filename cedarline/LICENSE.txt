@@ -1,0 +1,17 @@
+SiteBrim Free Website Template License · Version 1.0
+Copyright 2027 SiteBrim. All rights reserved except as granted here.
+
+Use and modify this template for personal and commercial websites, including
+finished websites you deliver to paying clients. You may deploy those sites,
+hand their files to the client and charge for your customization work.
+No credit link, payment or account is required.
+
+Please share the original download link. Do not sell, repackage or redistribute
+the template as a standalone template, theme, generator or template collection.
+You may fork this repository on GitHub as allowed by GitHub's terms. Template
+directories may display previews and link to the original demos and downloads.
+These terms cover SiteBrim's original template code and copy. They do not
+transfer trademark rights. Replace all fictional business details before launch.
+The template is provided as is, without warranty. Check calculations, service
+claims and any applicable legal or privacy requirements for your business.
+Fonts and third-party media retain their own licenses. See the included notices.

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Field Day | Lawn care services</title>
+    <meta
+      name="description"
+      content="We mow, edge and clear the clippings. You get your Saturday back. Check whether your home fits our weekly route."
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="planner.js"></script>
+  </head>
+  <body id="top" data-trade="lawn">
+    <a class="skip" href="#quote">Skip to planner</a>
+    <header class="wrap">
+      <a class="logo" href="#top"
+        ><svg aria-hidden="true" class="mark" viewBox="0 0 44 40">
+          <path
+            d="M22 3c6 0 6 8 4 12 5-7 14-6 14 1 0 5-5 6-10 6 8 2 10 10 4 13-4 2-9-3-12-8-3 5-8 10-12 8-6-3-4-11 4-13-5 0-10-1-10-6 0-7 9-8 14-1C16 11 16 3 22 3Z"
+          />
+          <circle cx="22" cy="20" r="4" fill="var(--paper)" /></svg
+        >Field Day</a
+      >
+      <nav aria-label="Main">
+        <a href="#services">Services</a><a href="#faq">Questions</a
+        ><a href="#quote">Check my route ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-in wrap">
+          <div class="copy">
+            <p class="kicker">Neighborhood lawn care</p>
+            <h1>A better yard.<br /><em>Every week.</em></h1>
+            <p class="lead">
+              We mow, edge and clear the clippings. You get your Saturday back. Check whether your
+              home fits our weekly route.
+            </p>
+            <a href="#quote" class="btn">Check my route <span aria-hidden="true">↘</span></a>
+          </div>
+          <figure>
+            <img
+              src="hero.webp"
+              fetchpriority="high"
+              alt="A freshly cut lawn in warm light, bordered by trees and garden beds"
+            />
+          </figure>
+        </div>
+      </section>
+      <section id="services" class="services wrap">
+        <div class="section-head">
+          <h2>Yard services</h2>
+          <p>Weekly visits & seasonal care</p>
+        </div>
+        <div class="grid">
+          <article class="service">
+            <div class="num">
+              <svg aria-hidden="true" viewBox="0 0 64 46">
+                <path
+                  d="M6 39h53M22 39Q22 21 8 15q15 1 21 15Q25 12 35 4q-1 14 2 23 7-13 20-12-15 9-14 24"
+                /></svg
+              >01
+            </div>
+            <h3>Weekly mowing</h3>
+            <p>Keep growth in check with regular cuts adjusted to the season.</p>
+          </article>
+          <article class="service">
+            <div class="num">
+              <svg aria-hidden="true" viewBox="0 0 64 46">
+                <path
+                  d="M6 38Q37 31 31 6m-13 32Q49 31 43 6M6 11l4 6 3-10 3 11 5-6M48 27l4 6 4-9"
+                /></svg
+              >02
+            </div>
+            <h3>Edges & paths</h3>
+            <p>Trim fence lines, define the driveway edges and clear hard surfaces.</p>
+          </article>
+          <article class="service">
+            <div class="num">
+              <svg aria-hidden="true" viewBox="0 0 64 46">
+                <path d="M10 36C2 9 34 15 51 5c0 23-15 37-34 29M7 41l32-23M20 31l1-8m6 3h10" /></svg
+              >03
+            </div>
+            <h3>Seasonal cleanup</h3>
+            <p>Get a separate plan for leaf removal, garden beds and overgrown corners.</p>
+          </article>
+        </div>
+      </section>
+      <section id="quote">
+        <div class="wrap split">
+          <div>
+            <p class="kicker">Check my route</p>
+            <h2>Are we already in your neighborhood?</h2>
+            <p>
+              A route match is a starting point. We’ll confirm the service area, access and
+              available dates with you.
+            </p>
+          </div>
+          <form id="planner" autocomplete="off" aria-label="Your visit plan">
+            <div class="fields">
+              <label
+                ><span>Service</span
+                ><select>
+                  <option>Weekly mowing</option>
+                  <option>Every other week</option>
+                  <option>One-time cleanup</option>
+                </select></label
+              ><label
+                ><span>ZIP code</span
+                ><input
+                  type="text"
+                  inputmode="numeric"
+                  pattern="[0-9]{5}"
+                  maxlength="5"
+                  required
+                  value="27408" /></label
+              ><label
+                ><span>Mowable area (sq ft)</span
+                ><input
+                  type="number"
+                  min="0.01"
+                  max="10000000"
+                  step="0.01"
+                  required
+                  value="4000" /></label
+              ><label
+                ><span>Gate width (inches)</span
+                ><input
+                  type="number"
+                  min="0"
+                  max="10000000"
+                  step="0.01"
+                  required
+                  value="42" /></label
+              ><label
+                ><span>Anything we should know?</span
+                ><textarea rows="2" maxlength="400">
+Please close the gate after each visit</textarea>
+              </label>
+            </div>
+            <div class="result">
+              <h3>Your visit plan</h3>
+              <noscript>Turn on JavaScript to calculate and copy the notes.</noscript>
+              <p id="summary" role="status"></p>
+              <div class="actions">
+                <a class="btn" id="email" hidden>Open email draft ↗</a
+                ><button type="button" id="copy" class="btn" disabled>Copy notes</button
+                ><button type="button" id="restore-example">Reset example</button>
+              </div>
+              <small id="feedback" role="status"></small
+              ><small id="preview"
+                >Sample planner. Your entries stay on this page. No request is sent.</small
+              >
+            </div>
+          </form>
+        </div>
+      </section>
+      <section id="faq" class="faq wrap split">
+        <h2>Common questions</h2>
+        <div>
+          <details>
+            <summary>Do I need to be home?</summary>
+            <p>
+              We’ll agree on access before the first visit. Let us know about locked gates, pets and
+              any yard features to avoid.
+            </p>
+          </details>
+          <details>
+            <summary>What happens when it rains?</summary>
+            <p>
+              If the ground is too wet for a clean cut, we’ll contact you about a new visit time.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="logo" href="#top"
+        ><svg aria-hidden="true" class="mark" viewBox="0 0 44 40">
+          <path
+            d="M22 3c6 0 6 8 4 12 5-7 14-6 14 1 0 5-5 6-10 6 8 2 10 10 4 13-4 2-9-3-12-8-3 5-8 10-12 8-6-3-4-11 4-13-5 0-10-1-10-6 0-7 9-8 14-1C16 11 16 3 22 3Z"
+          />
+          <circle cx="22" cy="20" r="4" fill="var(--paper)" /></svg
+        >Field Day</a
+      ><a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fieldstone | Asphalt paving services</title>
+    <meta
+      name="description"
+      content="Driveway paving, lot resurfacing and repairs. Tell us where traffic needs to keep moving and we’ll plan the work around it."
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="planner.js"></script>
+  </head>
+  <body id="top" data-trade="pave">
+    <a class="skip" href="#quote">Skip to planner</a>
+    <header class="wrap">
+      <a class="logo" href="#top"
+        ><svg aria-hidden="true" class="mark" viewBox="0 0 44 40">
+          <path d="M3 33 14 5h5L13 33Zm15 0L21 5h3l5 28Zm16 0L27 5h4l10 28Z" /></svg
+        >Fieldstone</a
+      >
+      <nav aria-label="Main">
+        <a href="#services">Services</a><a href="#faq">Questions</a
+        ><a href="#quote">Plan a site walk ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-in wrap">
+          <div class="copy">
+            <p class="kicker">Asphalt paving & repair</p>
+            <h1>Built for<br />heavy traffic.</h1>
+            <p class="lead">
+              Driveway paving, lot resurfacing and repairs. Tell us where traffic needs to keep
+              moving and we’ll plan the work around it.
+            </p>
+            <a href="#quote" class="btn">Plan a site walk <span aria-hidden="true">↘</span></a>
+          </div>
+          <figure>
+            <img
+              src="hero.webp"
+              fetchpriority="high"
+              alt="A crew member spreads black sealer across pavement in the evening light"
+            />
+          </figure>
+        </div>
+      </section>
+      <section id="services" class="services wrap">
+        <div class="section-head">
+          <h2>Paving services</h2>
+          <p>Commercial lots & private drives</p>
+        </div>
+        <div class="grid">
+          <article class="service">
+            <div class="num">
+              <svg aria-hidden="true" viewBox="0 0 64 46">
+                <path d="M4 39 23 5h18l19 34H4Zm28-29v5m0 6v4m0 6v5" /></svg
+              >01
+            </div>
+            <h3>Parking lots</h3>
+            <p>Plan resurfacing in sections so drivers can still reach your business.</p>
+          </article>
+          <article class="service">
+            <div class="num">
+              <svg aria-hidden="true" viewBox="0 0 64 46">
+                <path
+                  d="M5 38V17L23 5l17 12v21M4 38h55M12 38V22h21v16M44 22h10l6 16M12 28h21"
+                /></svg
+              >02
+            </div>
+            <h3>Driveways</h3>
+            <p>Map out the approach, drainage and edges before selecting a new surface.</p>
+          </article>
+          <article class="service">
+            <div class="num">
+              <svg aria-hidden="true" viewBox="0 0 64 46">
+                <path d="M4 8h56v29H4ZM34 8l-8 10 13 4-10 8 3 7m-6-19-10 4m23 0 10-3" /></svg
+              >03
+            </div>
+            <h3>Pavement repair</h3>
+            <p>Show us cracks, rough patches or low spots so we can assess the right repair.</p>
+          </article>
+        </div>
+      </section>
+      <section id="quote">
+        <div class="wrap split">
+          <div>
+            <p class="kicker">Plan a site walk</p>
+            <h2>How much of the lot needs paving?</h2>
+            <p>
+              Subtract only areas inside the rectangle. Confirm slopes, subgrade and quantities on
+              site before pricing.
+            </p>
+          </div>
+          <form id="planner" autocomplete="off" aria-label="Site walk notes">
+            <div class="fields">
+              <label
+                ><span>Project type</span
+                ><select>
+                  <option>Parking lot</option>
+                  <option>Driveway</option>
+                  <option>Pavement repair</option>
+                </select></label
+              ><label
+                ><span>Length (ft)</span
+                ><input
+                  type="number"
+                  min="0.01"
+                  max="10000000"
+                  step="0.01"
+                  required
+                  value="120" /></label
+              ><label
+                ><span>Width (ft)</span
+                ><input
+                  type="number"
+                  min="0.01"
+                  max="10000000"
+                  step="0.01"
+                  required
+                  value="80" /></label
+              ><label
+                ><span>Area to exclude (sq ft)</span
+                ><input
+                  type="number"
+                  min="0"
+                  max="10000000"
+                  step="0.01"
+                  required
+                  value="800" /></label
+              ><label
+                ><span>Traffic and access</span
+                ><textarea rows="2" maxlength="400">Keep the loading entrance open</textarea>
+              </label>
+            </div>
+            <div class="result">
+              <h3>Site walk notes</h3>
+              <noscript>Turn on JavaScript to calculate and copy the notes.</noscript>
+              <p id="summary" role="status"></p>
+              <div class="actions">
+                <a class="btn" id="email" hidden>Open email draft ↗</a
+                ><button type="button" id="copy" class="btn" disabled>Copy notes</button
+                ><button type="button" id="restore-example">Reset example</button>
+              </div>
+              <small id="feedback" role="status"></small
+              ><small id="preview"
+                >Sample planner. Your entries stay on this page. No request is sent.</small
+              >
+            </div>
+          </form>
+        </div>
+      </section>
+      <section id="faq" class="faq wrap split">
+        <h2>Common questions</h2>
+        <div>
+          <details>
+            <summary>Can we keep an entrance open?</summary>
+            <p>
+              Tell us when deliveries arrive and which entrances matter. We can discuss a phased
+              approach at the site walk.
+            </p>
+          </details>
+          <details>
+            <summary>Is the measured area a quote?</summary>
+            <p>
+              It helps us plan the visit. We still need to check the base, drainage and pavement
+              condition.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="logo" href="#top"
+        ><svg aria-hidden="true" class="mark" viewBox="0 0 44 40">
+          <path d="M3 33 14 5h5L13 33Zm15 0L21 5h3l5 28Zm16 0L27 5h4l10 28Z" /></svg
+        >Fieldstone</a
+      ><a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
